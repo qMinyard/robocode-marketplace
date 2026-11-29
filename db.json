@@ -1,0 +1,21 @@
+{
+  "products": [
+    {
+      "id": 5,
+      "title": "rqtrtqtre",
+      "description": "rqtrtrqhtjyj",
+      "price": 14269048431228,
+      "author_id": 5,
+      "photoUrl": "https://ek.ua/jpg_zoom1/1793947.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": 5,
+      "name": "yjeyej",
+      "nickname": "ytjeytjte",
+      "photoUrl": "https://ek.ua/jpg_zoom1/1793947.jpg",
+      "balance": 100000000000000
+    }
+  ]
+}
