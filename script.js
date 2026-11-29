@@ -1,7 +1,7 @@
 const productsGrid = document.getElementById('products-grid');
 let productsArray = [];
 
-const url = 'https://github.io';
+const url = 'https://uhjilehep.github.io/middle2627Les12/db.json';
 
 fetch(url)
     .then(async function(response) {
