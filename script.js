@@ -1,11 +1,12 @@
 const productsGrid = document.getElementById('products-grid');
 let productsArray = [];
 
-const url = 'https://uhjilehep.github.io/middle2627Les12/db.json';
+const url = 'https://github.io';
 
-fetch(url + '/products')
+fetch(url)
     .then(async function(response) {
-        let products = await response.json();
+        let data = await response.json();
+        let products = data.products;
         productsArray = products;
         
         productsGrid.innerHTML = '';

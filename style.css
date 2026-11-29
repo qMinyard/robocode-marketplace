@@ -10,7 +10,7 @@ body {
     background-color: #ffffff;
 }
 
-/* Шапка сайту */
+/* Шапка сайта */
 header {
     display: flex;
     justify-content: space-between;
@@ -43,14 +43,14 @@ header h1 {
     background-color: #f0f0f0;
 }
 
-/* Grid-сітка для товарів (3 колонки) */
+/* Grid-сетка для товаров (3 колонки) */
 #products-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
-/* Картка окремого продукту */
+/* Карточка отдельного товара */
 .product {
     background-color: #6e6e6e;
     color: #ffffff;
@@ -82,8 +82,10 @@ header h1 {
 .product-description {
     font-size: 13px;
     line-height: 1.4;
+    word-break: break-word;
 }
 
+/* Ссылка Seller profile */
 .product a {
     color: #ffffff;
     text-decoration: underline;
@@ -97,6 +99,7 @@ header h1 {
     color: #e0e0e0;
 }
 
+/* Кнопка Buy */
 .product button {
     width: 100%;
     padding: 8px;
